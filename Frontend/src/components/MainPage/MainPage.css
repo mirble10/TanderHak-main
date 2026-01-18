@@ -1,0 +1,169 @@
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.mainPage {
+    display: flex;
+
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.hearderMainPage {
+
+    height: 200px;
+    padding-top: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    font-size: 20px;
+}
+
+.hManePage {
+    color: black;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.pManePage {
+    color: black;
+    font-size: 20px;
+}
+
+.searchInputBlock {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+
+.searchInput1{
+   border-color: #d4dbe6;
+    height: 25px;
+    width: 600px;
+    padding: 15px;
+    font-size: 15pt;
+    border-radius: 15px;
+    margin-top: 0px;
+}
+
+.searchInput:hover {
+    border-color: rgb(182, 179, 179);
+    background-color: #e7eef7;
+    border: solid #e7eef7 1px;
+}
+
+.res {
+
+    padding: "5px"
+}
+
+.res:hover {
+    background-color: rgb(200 200 255) !important;
+}
+.chatWindow {
+    margin-top: 20px;
+    margin-bottom: 15px;
+    padding: 10px;
+    width: 600px;
+}
+
+.message {
+  margin: 5px 0;
+  display: flex;
+}
+
+.message.user {
+  justify-content: flex-end;
+}
+
+.message.bot {
+  justify-content: flex-start;
+}
+
+.bubble {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 12px;
+  max-width: 70%;
+}
+
+.user .bubble {
+  background: #DCF8C6; /* зелёный */
+}
+
+.bot .bubble {
+  background: #F1F0F0; /* серый */
+}
+
+.suggestionsList {
+  border: 1px solid #ccc;
+  margin-top: 0;
+  list-style: none;
+  padding: 0;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.suggestionItem {
+  cursor: pointer;
+  padding: 5px;
+  background: white;
+  transition: background 0.2s;
+}
+
+.suggestionItem:hover {
+  background: #e0e0e0;
+}
+
+.sendButton {
+  height: 30px;
+  margin-top: 10px;
+  padding: 8px 12px;
+  background: #4CAF50;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.sendButton:hover {
+  background: #45a049;
+}
+.rating-buttons {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.rating-buttons button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+  opacity: 0.6;
+}
+
+.rating-buttons button.active {
+  opacity: 1;
+  color: green;
+}
+
+.rating-buttons button:nth-child(2).active {
+  color: red;
+}
+.typed{
+ margin-left: 25px;
+}
+.dev{
+  display: flex;
+  align-items: center;
+  width: 700px;
+}
